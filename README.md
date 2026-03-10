@@ -45,8 +45,8 @@ Vintage mode. Accent color: warm brown `#8B6F47`. The "vintage ~" pane applies f
 
 | JPN | VTG |
 |:---:|:---:|
-| <img src="docs/bekkusu_jpn_20260311_143052.jpg" alt="JPN output sample" width="320"> | <img src="docs/bekkusu_vtg_20260311_143052.jpg" alt="VTG output sample" width="320"> |
-| `bekkusu_jpn_20260311_143052.jpg` | `bekkusu_vtg_20260311_143052.jpg` |
+| <img src="docs/bekkusu_jpn_20260311_053616.jpg" alt="JPN output sample" width="320"> | <img src="docs/bekkusu_vtg_20260311_053714.jpg" alt="VTG output sample" width="320"> |
+| `bekkusu_jpn_20260311_053616.jpg` | `bekkusu_vtg_20260311_053714.jpg` |
 
 ---
 
