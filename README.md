@@ -28,7 +28,7 @@ A tiny ESP32-CAM powered camera with a built-in web UI, physical shutter button,
 The default mode. Accent color: japan red `#BC002D`. The "artsy ><" pane shows a 4-level posterized duotone mapping shadows to red and highlights to cream.
 
 <p align="center">
-  <img src="assets/bekkusu-cam-jpn.png" alt="bekkusu-cam JPN mode UI" width="720">
+  <img src="docs/bekkusu-cam-jpn.png" alt="bekkusu-cam JPN mode UI" width="720">
 </p>
 
 ### VTG Mode
@@ -36,7 +36,7 @@ The default mode. Accent color: japan red `#BC002D`. The "artsy ><" pane shows a
 Vintage mode. Accent color: warm brown `#8B6F47`. The "vintage ~" pane applies film-like adjustments — desaturation, slight contrast, lifted blacks, and a warm color shift — keeping the image close to the original.
 
 <p align="center">
-  <img src="assets/bekkusu-cam-vtg.png" alt="bekkusu-cam VTG mode UI" width="720">
+  <img src="docs/bekkusu-cam-vtg.png" alt="bekkusu-cam VTG mode UI" width="720">
 </p>
 
 ---
@@ -45,7 +45,7 @@ Vintage mode. Accent color: warm brown `#8B6F47`. The "vintage ~" pane applies f
 
 | JPN | VTG |
 |:---:|:---:|
-| <img src="assets/bekkusu_jpn_20260311_143052.jpg" alt="JPN output sample" width="320"> | <img src="assets/bekkusu_vtg_20260311_143052.jpg" alt="VTG output sample" width="320"> |
+| <img src="docs/bekkusu_jpn_20260311_143052.jpg" alt="JPN output sample" width="320"> | <img src="docs/bekkusu_vtg_20260311_143052.jpg" alt="VTG output sample" width="320"> |
 | `bekkusu_jpn_20260311_143052.jpg` | `bekkusu_vtg_20260311_143052.jpg` |
 
 ---
