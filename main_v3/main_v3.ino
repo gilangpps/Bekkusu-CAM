@@ -16,8 +16,8 @@
 #include "esp_http_server.h"
 #include <vector>
 
-#define AP_SSID "your-ssid"
-#define AP_PASS "your-pass"
+#define AP_SSID "bekkusu-cam"
+#define AP_PASS "04012025"
 
 // AI-Thinker default pins
 #define PWDN_GPIO_NUM     32
@@ -71,8 +71,8 @@ bool initCamera() {
   config.xclk_freq_hz = 20000000;
   config.pixel_format = PIXFORMAT_JPEG;
 
-  config.frame_size = FRAMESIZE_QVGA;
-  config.jpeg_quality = 12;
+  config.frame_size = FRAMESIZE_UXGA;
+  config.jpeg_quality = 8;
   config.fb_count = 1;
 
   esp_err_t err = esp_camera_init(&config);
