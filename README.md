@@ -21,7 +21,7 @@ Bekkusu-CAM turns a simple AI-Thinker ESP32-CAM module into a full-fledged stand
 
 ---
 
-## 🎨 Processing Modes
+## Processing Modes
 
 The Web UI features a mode switch letting you toggle between two carefully crafted visual aesthetics:
 
