@@ -21,7 +21,7 @@ Bekkusu-CAM turns a simple AI-Thinker ESP32-CAM module into a full-fledged stand
 
 ---
 
-## Processing Modes
+## 🎨 Processing Modes
 
 The Web UI features a mode switch letting you toggle between two carefully crafted visual aesthetics:
 
@@ -47,8 +47,8 @@ Vintage mode. Accent color: warm brown `#8B6F47`. The "vintage ~" pane applies f
 
 |                               JPN (Japan Red Duotone)                                |                                  VTG (Vintage Film)                                  |
 | :----------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------: |
-| <img src="docs/bekkusu_jpn_20260311_053616.jpg" alt="JPN output sample" width="320"> | <img src="docs/bekkusu_vtg_20260311_053714.jpg" alt="VTG output sample" width="320"> |
-|                          `bekkusu_jpn_20260311_053616.jpg`                           |                          `bekkusu_vtg_20260311_053714.jpg`                           |
+| <img src="docs/preview-jpn.jpg" alt="JPN output sample" width="320"> | <img src="docs/preview-vtg.jpeg" alt="VTG output sample" width="320"> |
+|                          `preview-jpn.jpg`                           |                          `preview-vtg.jpeg`                           |
 
 ---
 
@@ -60,7 +60,7 @@ Open `main_v3/main_v3.ino` in your Arduino IDE or PlatformIO. The default creden
 
 ```cpp
 #define AP_SSID "bekkusu-cam"
-#define AP_PASS "04012025"
+#define AP_PASS "yourpassid"
 ```
 
 _(Feel free to update these to custom values before flashing!)_
@@ -74,7 +74,7 @@ _(Feel free to update these to custom values before flashing!)_
 ### 2. Connect & Shoot
 
 1. Power up your ESP32-CAM module.
-2. Connect your smartphone, tablet, or laptop to the `bekkusu-cam` WiFi network (password: `04012025`).
+2. Connect your smartphone, tablet, or laptop to the `bekkusu-cam` WiFi network (password: `yourpassid`).
 3. Open your favorite web browser and navigate to `http://192.168.4.1`.
 4. Tap **cheese!** on the screen OR press the physical button wired to GPIO 13.
 5. Toggle between **JPN** and **VTG** using the top header switch to find your style.
